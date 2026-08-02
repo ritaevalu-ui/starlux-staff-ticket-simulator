@@ -1,1 +1,1 @@
-# starlux-staff-ticket-simulator
+# starlux-staff-ticket-AI
